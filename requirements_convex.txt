@@ -1,0 +1,67 @@
+# 凸分解和XML生成所需的Python包
+# 基于 conda 环境 stl2mjcf 中的实际安装版本
+
+# ============= 核心依赖 =============
+
+# 3D网格处理
+trimesh==4.10.1
+
+# 凸分解库
+coacd==1.0.7
+
+# XML处理
+lxml==6.0.2
+
+# 数值计算
+numpy==2.2.6
+
+# 终端彩色输出
+termcolor==3.2.0
+
+# 中文拼音转换
+pypinyin==0.55.0
+
+# ============= Windows依赖 =============
+
+# Windows COM接口（用于SolidWorks自动化）
+pywin32==311
+
+# ============= 可选依赖 =============
+
+# 图像处理（用于纹理，trimesh可能需要）
+Pillow==12.0.0
+
+# MuJoCo（用于测试生成的XML）
+mujoco==3.4.0
+
+# OpenGL渲染（可选）
+PyOpenGL==3.1.10
+
+# ============= 其他依赖 =============
+
+# 类型检查
+typeguard==4.4.4
+typing-extensions==4.15.0
+
+# CLI工具
+tyro==1.0.2
+
+# 文档解析
+docstring-parser==0.17.0
+
+# 工具库
+etils==1.13.0
+fsspec==2025.12.0
+importlib-resources==6.5.2
+zipp==3.23.0
+
+# 抽象层
+absl-py==2.3.1
+
+# OpenGL窗口管理
+glfw==2.10.0
+
+# ============= 标准库（Python内置，无需安装） =============
+# os, sys, csv, hashlib, logging, re, shutil, pathlib
+# typing, dataclasses, copy, tkinter, traceback
+
